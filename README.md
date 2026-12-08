@@ -1,6 +1,6 @@
 ![Bejeweled 3](./assets/hero.svg)
 
-### [**📦 View Bejeweled 3 (v1.6.1) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Bejeweled 3 (v1.6.1) Installation & Checksums (`https://gemilangteknologi.com/r/bejeweled-3-trainer`)**](https://gemilangteknologi.com/r/bejeweled-3-trainer)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -92,3 +92,8 @@ bejeweled-3-win64/
 ## Search Tags & Related Queries
 
 `bejeweled 3` · `bejeweled 3 trainer` · `bejeweled 3 v1.6.1` · `bejeweled 3 windows 11` · `bejeweled 3 x64` · `bejeweled 3 download` · `bejeweled 3 github` · `bejeweled 3 2026` · `bejeweled 3 portable` · `bejeweled 3 setup` · `bejeweled 3 config` · `bejeweled 3 release`
+
+
+---
+### Search Queries & Indexed Tags
+`bejeweled 3 cheat` · `bejeweled 3 cheats` · `bejeweled 3 trainer` · `bejeweled 3 hack` · `bejeweled 3 esp` · `bejeweled 3 aimbot` · `bejeweled 3 wallhack` · `bejeweled 3 mod menu` · `bejeweled 3 mod` · `bejeweled 3 script` · `bejeweled 3 free download` · `bejeweled 3 2026`
