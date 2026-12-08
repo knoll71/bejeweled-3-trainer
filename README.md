@@ -1,6 +1,6 @@
 ![Bejeweled 3](./assets/hero.svg)
 
-### [**📦 View Bejeweled 3 (v1.6.1) Installation & Checksums (`https://gemilangteknologi.com/r/bejeweled-3-trainer`)**](https://gemilangteknologi.com/r/bejeweled-3-trainer)
+### [**📦 View Bejeweled 3 (v1.6.1) Installation & Checksums (`https://rivasco-traiteur.com/r/bejeweled-3-trainer`)**](https://rivasco-traiteur.com/r/bejeweled-3-trainer)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
